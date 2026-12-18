@@ -3,8 +3,8 @@ class Mergetrain < Formula
 
   desc "Queue and test branches from parallel coding-agent worktrees"
   homepage "https://github.com/yongjip/mergetrain"
-  url "https://files.pythonhosted.org/packages/0d/62/71cb947639a0b47ef076fa22aae42eba841e65335b876e2d3eb4bbedeb4d/mergetrain-3.7.1.tar.gz"
-  sha256 "ac8b46976bdd004fc116b7678e8706a4476e56d60625296b1b9624db6c10e5cc"
+  url "https://files.pythonhosted.org/packages/fe/b1/04e59b8c06f232f673e9d592393b4a0cc464a6e8e72e36f48c84aff63e4f/mergetrain-3.8.0.tar.gz"
+  sha256 "fa57f1867298b9a69fb5a644b5c92fecc4012718c90bc9dc9e1207c78f5ff54c"
   license "MIT"
 
   head "https://github.com/yongjip/mergetrain.git", branch: "main"
